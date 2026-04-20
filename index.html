@@ -12,36 +12,43 @@
             align-items: center;
             height: 100vh;
             margin: 0;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
         }
         .container {
             text-align: center;
             background: white;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            border: 3px solid #f5576c;
         }
         h1 {
-            color: #333;
+            color: #f5576c;
             margin: 0;
-            font-size: 2.5em;
+            font-size: 3em;
+            font-weight: bold;
         }
         p {
-            color: #666;
+            color: #333;
             margin-top: 10px;
-            font-size: 1.1em;
+            font-size: 1.2em;
         }
         .emoji {
-            font-size: 3em;
+            font-size: 4em;
             margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <div class="emoji">🚀</div>
-        <h1>¡Hola desde Node.js!</h1>
-        <p>Tu servidor local está funcionando correctamente</p>
+        <div class="emoji">⚡</div>
+        <h1>¡Aplicación Actualizada!</h1>
+        <p>Despliegue automático en Render completado ✨</p>
         <p id="timestamp"></p>
     </div>
 
