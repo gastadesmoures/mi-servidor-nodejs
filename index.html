@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servidor Node.js</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            color: #333;
+            margin: 0;
+            font-size: 2.5em;
+        }
+        p {
+            color: #666;
+            margin-top: 10px;
+            font-size: 1.1em;
+        }
+        .emoji {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">🚀</div>
+        <h1>¡Hola desde Node.js!</h1>
+        <p>Tu servidor local está funcionando correctamente</p>
+        <p id="timestamp"></p>
+    </div>
+
+    <script>
+        // JavaScript para mostrar la hora actual
+        function actualizarHora() {
+            const ahora = new Date();
+            const hora = ahora.toLocaleTimeString('es-ES');
+            document.getElementById('timestamp').textContent = `Hora actual: ${hora}`;
+        }
+
+        // Actualizar la hora cada segundo
+        actualizarHora();
+        setInterval(actualizarHora, 1000);
+
+        console.log('¡Página cargada correctamente!');
+    </script>
+</body>
+</html>
