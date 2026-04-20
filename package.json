@@ -1,0 +1,13 @@
+{
+  "name": "mi-servidor-nodejs",
+  "version": "1.0.0",
+  "description": "Servidor Node.js simple para deploy en Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["nodejs", "express", "render"],
+  "author": "",
+  "license": "ISC"
+}
